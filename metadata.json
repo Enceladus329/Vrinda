@@ -1,0 +1,8 @@
+{
+  "name": "SilentSync Web Controller",
+  "description": "A high-fidelity web interface and simulation dashboard for the SilentSync low-latency audio streaming system. visualize real-time packet buffering, clock synchronization, and audio spectrum analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
